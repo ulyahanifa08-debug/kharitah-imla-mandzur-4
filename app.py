@@ -10,8 +10,8 @@ from google.genai import types
 # KONFIGURASI HALAMAN & GAYA (PASTEL MINT)
 # ==========================================
 st.set_page_config(
-    page_title="خريطة الإملاء — الوصل والفصل (الاختباري)",
-    page_icon="📝",
+    page_title="خريطة الإملاء — الوصل والفصل (المنظور)",
+    page_icon="👁️",
     layout="centered",
 )
 
@@ -58,50 +58,50 @@ st.markdown(
 )
 
 # ==========================================
-# BANK SOAL IKHTIBARI (BAB 4 - الوصل والفصل)
+# BANK TEKS MANDZHUR (BAB 4 - الوصل والفصل)
 # ==========================================
-SOAL_IKHTIBARI = {
+TEKS_MANDZHUR = {
     "المستوى ١ — المبتدئ (١٠ درجات)": {
         "kode": "lvl1",
         "bobot": 10,
         "soal_teks": (
-            "حدد حكم الرسم (وصل / فصل) ثم اكتب الشكل الصحيح في إجابتك:\n"
-            "1. عَنْ + مَا الاستفهامية (تَسْأَلُ؟)\n"
-            "2. مِنْ + مَا الموصولة / الزائدة\n"
-            "3. أَنْ الناصبة + لَا النافية (تُهْمِلَ)\n"
-            "4. إِنْ الشرطية + لَا (تَحْضُرْ)\n"
-            "5. حِينَ + إِذْ المنونة\n"
-            "6. أَنْ المفسرة / المخففة + لَا (وفق ضابط الباب)\n"
-            "7. ثُلْثُ + مِائَةٍ (كسر مضاف)\n"
-            "8. أَرْبَعُ + مِائَةٍ (آحاد مع مائة)\n"
-            "9. حَبَّ + ذَا\n"
-            "10. فِي + مَنْ"
+            "تأمل الصيغ التالية ثم اكتبها من الذاكرة بعد إخفاء النص:\n"
+            "1. عَمَّ (عَنْ + مَا الاستفهامية)\n"
+            "2. مِمَّا (مِنْ + مَا الموصولة / الزائدة)\n"
+            "3. أَلَّا (أَنْ الناصبة + لَا النافية)\n"
+            "4. إِلَّا (إِنْ الشرطية + لَا)\n"
+            "5. حِينَئِذٍ (حِينَ + إِذْ المنونة)\n"
+            "6. أَنْ لَا (وفق ضابط الفصل)\n"
+            "7. ثُلْثُ مِائَةٍ (كسر مضاف)\n"
+            "8. أَرْبَعِمِائَةٍ (آحاد مع مائة)\n"
+            "9. حَبَّذَا (حَبَّ + ذَا)\n"
+            "10. فِيمَنْ (فِي + مَنْ)"
         ),
         "kunci": (
-            "1. عَمَّ (وصل) · 2. مِمَّا (وصل) · 3. أَلَّا (وصل) · 4. إِلَّا (وصل) · 5. حِينَئِذٍ (وصل) · "
-            "6. أَنْ لَا (فصل) · 7. ثُلْثُ مِائَةٍ (فصل) · 8. أَرْبَعِمِائَةٍ (وصل) · 9. حَبَّذَا (وصل) · 10. فِيمَنْ (وصل)"
+            "1. عَمَّ · 2. مِمَّا · 3. أَلَّا · 4. إِلَّا · 5. حِينَئِذٍ · "
+            "6. أَنْ لَا · 7. ثُلْثُ مِائَةٍ · 8. أَرْبَعِمِائَةٍ · 9. حَبَّذَا · 10. فِيمَنْ"
         ),
-        "catatan_penilaian": "Nilai ketepatan حكم الوصل/الفصل dan bentuk penulisan yang benar (10 butir × 1 poin).",
+        "catatan_penilaian": "Nilai ketepatan penulisan mandzhur pada الوصل والفصل (10 butir × 1 poin).",
     },
     "المستوى ٢ — المتوسط (٥ درجات)": {
         "kode": "lvl2",
         "bobot": 5,
         "soal_teks": (
-            "أ. اختر الرسم الإملائي الصحيح (٥ درجات):\n"
-            "1. (عَمَّ / عَمَّا) تَسْأَلُ يَا أَخِي؟\n"
-            "2. يَنْبَغِي (أَلَّا / إِلَّا) تُهْمِلَ مُرَاجَعَةَ الْقَوَاعِدِ.\n"
-            "3. (إِلَّا / أَلَّا) تَحْضُرِ الْجَلْسَةَ فَلَنْ تَسْتَفِيدَ.\n"
-            "4. اجْتَمَعَ الْقَوْمُ (حِينَئِذٍ / حِينَ إِذْ) بَدَأَ اللِّقَاءُ.\n"
-            "5. قَرَأْتُ (ثُلْثَ مِائَةٍ / ثُلْثُمِائَةٍ) صَفْحَةٍ."
+            "تأمل الجمل التالية ثم اكتب الرسم الصحيح من الذاكرة:\n"
+            "1. عَمَّ تَسْأَلُ يَا أَخِي؟\n"
+            "2. يَنْبَغِي أَلَّا تُهْمِلَ مُرَاجَعَةَ الْقَوَاعِدِ.\n"
+            "3. إِلَّا تَحْضُرِ الْجَلْسَةَ فَلَنْ تَسْتَفِيدَ.\n"
+            "4. اجْتَمَعَ الْقَوْمُ حِينَئِذٍ بَدَأَ اللِّقَاءُ.\n"
+            "5. قَرَأْتُ ثُلْثَ مِائَةٍ صَفْحَةٍ."
         ),
-        "kunci": "أ: 1. عَمَّ · 2. أَلَّا · 3. إِلَّا · 4. حِينَئِذٍ · 5. ثُلْثَ مِائَةٍ",
-        "catatan_penilaian": "Bagian أ (5 butir × 1 poin). Total 5.",
+        "kunci": "1. عَمَّ · 2. أَلَّا · 3. إِلَّا · 4. حِينَئِذٍ · 5. ثُلْثَ مِائَةٍ",
+        "catatan_penilaian": "Fokus ketepatan 5 frasa/kalimat mandzhur (5 poin).",
     },
     "المستوى ٣ — المتقدم (٢٠ درجة)": {
         "kode": "lvl3",
         "bobot": 20,
         "soal_teks": (
-            "راجع الفقرة التالية واكتبها كاملة مع التحقق من صحة الوصل والفصل:\n"
+            "اقرأ الفقرة التالية جيدًا، ثم أخفِها واكتبها كاملة من الذاكرة مع مراعاة الوصل والفصل:\n"
             "فِي الْكِتَابَةِ الْيَوْمِيَّةِ، لَا يَكْفِي أَنْ يَعْرِفَ الْكَاتِبُ مَعْنَى الْجُمْلَةِ فَحَسْبُ، "
             "بَلْ يَحْتَاجُ إِلَى ضَبْطِ رَسْمِهَا حَتَّى لَا يَلْتَبِسَ الْمَعْنَى عَلَى الْقَارِئِ. "
             "فَإِذَا سَأَلْتَ زَمِيلَكَ: عَمَّ تَبْحَثُ؟ فَذَلِكَ يَخْتَلِفُ عَنْ قَوْلِكَ: سَأُخْبِرُكَ عَمَّا دَارَ فِي الِاجْتِمَاعِ. "
@@ -137,20 +137,20 @@ def get_secret(key: str, default: str = "") -> str:
         return os.environ.get(key, default)
 
 
-def nilai_ikhtibari(mustawa: str, soal: dict, jawaban: str) -> dict:
+def nilai_mandzhur(mustawa: str, teks: dict, jawaban: str) -> dict:
     api_key = get_secret("GEMINI_API_KEY")
     if not api_key:
         raise ValueError("GEMINI_API_KEY belum diatur di Secrets.")
 
     client = genai.Client(api_key=api_key)
-    bobot = soal["bobot"]
+    bobot = teks["bobot"]
     prompt = f"""
-Nilai jawaban ujian *Imla' Ikhtibari* mahasiswa pada BAB 4: الوصل والفصل ({mustawa}).
+Nilai latihan *Imla' Mandzhur* mahasiswa pada BAB 4: الوصل والفصل ({mustawa}).
 Skala nilai: 0 sampai {bobot}.
-Catatan khusus: {soal["catatan_penilaian"]}
+Catatan khusus: {teks["catatan_penilaian"]}
 
 KUNCI / TEKS ACUAN:
-{soal["kunci"]}
+{teks["kunci"]}
 
 JAWABAN MAHASISWA:
 {jawaban}
@@ -210,37 +210,51 @@ st.markdown(
     """
     <div class="hero-card">
       <div style="font-size:1.75rem;font-weight:700;color:#18332c;direction:rtl;text-align:right;">خَرِيطَةُ الْإِمْلَاءِ</div>
-      <div style="font-size:1.05rem;color:#3d6b5e;margin-top:4px;">الباب الرابع: الوصل والفصل — الإملاء الاختباري (Total ٣٥ درجة)</div>
+      <div style="font-size:1.05rem;color:#3d6b5e;margin-top:4px;">الباب الرابع: الوصل والفصل — الإملاء المنظور (Total ٣٥ درجة)</div>
     </div>
     """,
     unsafe_allow_html=True,
 )
 
-tab_ujian, tab_admin = st.tabs(["📝 Ujian Ikhtibari", "🔐 Admin"])
+tab_latihan, tab_admin = st.tabs(["👁️ Latihan Mandzhur", "🔐 Admin"])
 
-with tab_ujian:
+with tab_latihan:
     st.markdown(
-        '<div class="hint-bar"><strong>Petunjuk:</strong> Matikan <em>autocorrect</em>. Tidak perlu mengisi nama atau NIM.</div>',
+        '<div class="hint-bar"><strong>Petunjuk:</strong> Baca teks terlebih dahulu, sembunyikan untuk menulis dari ingatan, lalu matikan <em>autocorrect</em>. Tidak perlu mengisi nama atau NIM.</div>',
         unsafe_allow_html=True,
     )
 
-    mustawa = st.selectbox("Pilih Mustawa:", list(SOAL_IKHTIBARI.keys()))
-    soal = SOAL_IKHTIBARI[mustawa]
+    mustawa = st.selectbox("Pilih Mustawa:", list(TEKS_MANDZHUR.keys()))
+    teks = TEKS_MANDZHUR[mustawa]
 
-    st.markdown(f'<div class="rtl-box" style="white-space:pre-line;">{soal["soal_teks"]}</div>', unsafe_allow_html=True)
+    if "sembunyikan_teks_bab4" not in st.session_state:
+        st.session_state.sembunyikan_teks_bab4 = False
 
-    with st.form("form_ikhtibari_bab4"):
-        jawaban = st.text_area("اكتب إجابتك هنا / Jawaban Ujian:", height=200, placeholder="اكتب هنا...")
-        kirim = st.form_submit_button("✅ Kirim & Nilai Ujian", type="primary", use_container_width=True)
+    col_btn1, col_btn2 = st.columns(2)
+    with col_btn1:
+        if st.button("🙈 Sembunyikan Teks", use_container_width=True):
+            st.session_state.sembunyikan_teks_bab4 = True
+    with col_btn2:
+        if st.button("👁️ Tampilkan Teks", use_container_width=True):
+            st.session_state.sembunyikan_teks_bab4 = False
+
+    if not st.session_state.sembunyikan_teks_bab4:
+        st.markdown(f'<div class="rtl-box" style="white-space:pre-line;">{teks["soal_teks"]}</div>', unsafe_allow_html=True)
+    else:
+        st.info("Teks disembunyikan. Silakan tulis dari ingatan pada kolom di bawah.")
+
+    with st.form("form_mandzhur_bab4"):
+        jawaban = st.text_area("اكتب ما حفظته هنا / Jawaban Mandzhur:", height=200, placeholder="اكتب هنا...")
+        kirim = st.form_submit_button("✅ Kirim & Nilai Latihan", type="primary", use_container_width=True)
 
     if kirim:
         if not jawaban.strip():
             st.warning("Jawaban tidak boleh kosong.")
         else:
-            with st.spinner("Menilai ujian..."):
+            with st.spinner("Menilai latihan..."):
                 try:
-                    hasil = nilai_ikhtibari(mustawa, soal, jawaban.strip())
-                    bobot = soal["bobot"]
+                    hasil = nilai_mandzhur(mustawa, teks, jawaban.strip())
+                    bobot = teks["bobot"]
                     mentah = float(hasil.get("nilai_mentah", 0))
                     persen = float(hasil.get("persen", (mentah / bobot) * 100 if bobot else 0))
 
@@ -253,11 +267,11 @@ with tab_ujian:
                         )
 
                     with st.expander("📖 Kunci Jawaban"):
-                        st.markdown(f'<div class="rtl-box" style="white-space:pre-line;">{soal["kunci"]}</div>', unsafe_allow_html=True)
+                        st.markdown(f'<div class="rtl-box" style="white-space:pre-line;">{teks["kunci"]}</div>', unsafe_allow_html=True)
 
                     ok, msg = simpan_gsheet(
                         {
-                            "jenis": "Imla Ikhtibari - Bab 4 (Al-Washl wa al-Fashl)",
+                            "jenis": "Imla Mandzur - Bab 4 (Al-Washl wa al-Fashl)",
                             "mustawa": mustawa,
                             "skor": round(persen, 1),
                             "jawaban": jawaban.strip(),
@@ -269,23 +283,23 @@ with tab_ujian:
                     st.error(f"Gagal menilai: {e}")
 
 with tab_admin:
-    st.markdown("### Rekap Nilai Ikhtibari (Bab 4)")
-    expected_pass = get_secret("ADMIN_PASSWORD", get_secret("GSHEET_TOKEN", "kharitah-imla-ikhtibari-4"))
+    st.markdown("### Rekap Nilai Mandzhur (Bab 4)")
+    expected_pass = get_secret("ADMIN_PASSWORD", get_secret("GSHEET_TOKEN", "kharitah-imla-mandzur-4"))
     pwd = st.text_input("Password Admin:", type="password")
 
     if pwd == expected_pass:
         if st.button("🔄 Refresh Data"):
-            st.session_state.pop("df_ikhtibari_bab4", None)
+            st.session_state.pop("df_mandzur_bab4", None)
 
-        if "df_ikhtibari_bab4" not in st.session_state:
+        if "df_mandzur_bab4" not in st.session_state:
             ok, res = muat_gsheet()
             if ok:
-                st.session_state.df_ikhtibari_bab4 = res
+                st.session_state.df_mandzur_bab4 = res
             else:
-                st.session_state.df_ikhtibari_bab4 = None
+                st.session_state.df_mandzur_bab4 = None
                 st.error(res)
 
-        df = st.session_state.get("df_ikhtibari_bab4")
+        df = st.session_state.get("df_mandzur_bab4")
         if isinstance(df, pd.DataFrame) and not df.empty:
             view = df.copy()
             skor_col = "Skor" if "Skor" in view.columns else ("skor" if "skor" in view.columns else None)
@@ -306,7 +320,7 @@ with tab_admin:
             st.download_button(
                 "📥 Download CSV",
                 data=view.to_csv(index=False).encode("utf-8-sig"),
-                file_name="kharitah-imla-ikhtibari-4.csv",
+                file_name="kharitah-imla-mandzur-4.csv",
                 mime="text/csv",
                 use_container_width=True,
             )
